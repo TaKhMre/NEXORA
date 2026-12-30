@@ -1,0 +1,2 @@
+# NEXORA
+Daily Planner
